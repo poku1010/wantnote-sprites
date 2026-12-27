@@ -1,0 +1,16 @@
+{
+  "name": "wantnote",
+  "version": "0.1.0",
+  "description": "A personal agent you tell what you want. It checks the web every day until you can have it.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "dev": "node dev/dev.mjs",
+    "preview": "node preview/build.mjs"
+  }
+}
