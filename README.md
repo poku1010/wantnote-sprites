@@ -6,7 +6,7 @@ Write down what you want. WantNote keeps looking, and your phone buzzes when you
 
 ![A granted wish: two looks a minute apart both read US$18.00, then one push.](docs/granted.jpg)
 
-[Watch the 80 second demo](docs/wantnote-demo.mp4). It has captions and no sound.
+[Watch the 80 second demo on X](https://x.com/TheLedgerUncle/status/2137041007703457943). It has captions and no sound. The file is also in [`docs/wantnote-demo.mp4`](docs/wantnote-demo.mp4).
 
 ## What it does
 
