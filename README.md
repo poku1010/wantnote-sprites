@@ -2,7 +2,7 @@
 
 Write down what you want. WantNote keeps looking, and your phone buzzes when you can have it.
 
-> **Where it stands on December 27, 2026:** wishes have come true from start to finish on two real Sprites, with one push each. The first wake-up by the morning schedule is still to be seen.
+> **Where it stands on December 28, 2026:** wishes have come true from start to finish on two real Sprites, with one push each. The 8:00 morning schedule has woken up by itself and run cleanly, with no wishes to look at that morning. A scheduled run that actually checks a price is still to be seen.
 
 ![A granted wish: two looks a minute apart both read US$18.00, then one push.](docs/granted.jpg)
 
@@ -93,7 +93,7 @@ You need a Fly.io organization on Sprites 2, a Pushover account and Claude Code 
 |---|---|
 | Price reading, odd pages, evidence checks, two looks, one push, restarts, double presses, hostile pages | `npm test`, with the real elf and the real scout in separate processes |
 | Two Sprites at once, the GET-only rule, the elf wiping the scout through a grant after every page (about 2 seconds), Claude reading a wish, one push through the connector and no second one | done on real Sprites |
-| Waking up on schedule in the morning | set up on real Sprites, first run on December 28, 2026 |
+| Waking up on schedule in the morning | seen once on real Sprites, on December 28, 2026: it woke by itself at 8:00 and ran cleanly, with no wishes to look at. A scheduled run that checks a price is still to be seen |
 
 ## Built during Hack-mas 2026
 
